@@ -1,0 +1,368 @@
+2025-09-07T20:18:27.386+07:00  INFO 364 --- [backend] [main] simpleSecurity.Main                      : Starting Main using Java 21.0.7 with PID 364 (C:\Users\ADMIN\Desktop\backend-main\security\build\classes\java\main started by ADMIN in C:\Users\ADMIN\Desktop\backend-main\security)
+2025-09-07T20:18:27.386+07:00  INFO 364 --- [backend] [main] simpleSecurity.Main                      : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T20:18:29.230+07:00  INFO 364 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T20:18:29.230+07:00  INFO 364 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2025-09-07T20:18:29.277+07:00  INFO 364 --- [backend] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface simpleSecurity.repository.PermissionRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-09-07T20:18:29.277+07:00  INFO 364 --- [backend] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface simpleSecurity.repository.RefreshTokenRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-09-07T20:18:29.277+07:00  INFO 364 --- [backend] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface simpleSecurity.repository.RoleRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-09-07T20:18:29.277+07:00  INFO 364 --- [backend] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface simpleSecurity.repository.UserRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-09-07T20:18:29.277+07:00  INFO 364 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 0 JDBC repository interfaces.
+2025-09-07T20:18:29.303+07:00  INFO 364 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T20:18:29.305+07:00  INFO 364 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-07T20:18:29.355+07:00  INFO 364 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 4 JPA repository interfaces.
+2025-09-07T20:18:30.215+07:00  INFO 364 --- [backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-07T20:18:30.230+07:00  INFO 364 --- [backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T20:18:30.246+07:00  INFO 364 --- [backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-09-07T20:18:30.332+07:00  INFO 364 --- [backend] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T20:18:30.333+07:00  INFO 364 --- [backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2840 ms
+2025-09-07T20:18:30.591+07:00  INFO 364 --- [backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-07T20:18:30.739+07:00  INFO 364 --- [backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-07T20:18:30.777+07:00  INFO 364 --- [backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-07T20:18:31.229+07:00  INFO 364 --- [backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-07T20:18:31.260+07:00  INFO 364 --- [backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-07T20:18:32.651+07:00  INFO 364 --- [backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2d593b56
+2025-09-07T20:18:32.651+07:00  INFO 364 --- [backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-07T20:18:33.385+07:00  WARN 364 --- [backend] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-07T20:18:33.409+07:00  INFO 364 --- [backend] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.41
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-07T20:18:35.355+07:00  INFO 364 --- [backend] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-07T20:18:36.868+07:00  INFO 364 --- [backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-07T20:18:38.648+07:00  INFO 364 --- [backend] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-07T20:18:40.245+07:00  INFO 364 --- [backend] [main] s.configuration.ScheduleConfiguration    : Task scheduler initialized with pool size: 0
+2025-09-07T20:18:40.480+07:00  WARN 364 --- [backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-07T20:18:41.503+07:00 DEBUG 364 --- [backend] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2025-09-07T20:18:42.125+07:00 DEBUG 364 --- [backend] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-09-07T20:18:43.447+07:00  INFO 364 --- [backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-07T20:18:43.491+07:00  INFO 364 --- [backend] [main] simpleSecurity.Main                      : Started Main in 16.932 seconds (process running for 18.094)
+2025-09-07T20:43:14.290+07:00  INFO 364 --- [backend] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T20:43:14.368+07:00  INFO 364 --- [backend] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T20:43:14.724+07:00  INFO 364 --- [backend] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 355 ms
+2025-09-07T20:43:15.312+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T20:43:15.634+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2025-08-01T13:34:44Z
+2025-09-07T20:43:15.649+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2025-09-07T20:43:15.673+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2025-08-01T13:34:44Z
+2025-09-07T20:43:15.700+07:00  WARN 364 --- [backend] [http-nio-8080-exec-1] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /permissions from IP: 0:0:0:0:0:0:0:1
+2025-09-07T20:47:20.397+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /roles
+2025-09-07T20:47:20.492+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:47:20.570+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /roles
+2025-09-07T20:47:59.178+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /roles
+2025-09-07T20:47:59.179+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:47:59.179+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /roles
+2025-09-07T20:48:57.262+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /auth/
+2025-09-07T20:48:57.277+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-7] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2025-08-01T15:07:16Z
+2025-09-07T20:48:57.277+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-7] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2025-09-07T20:48:57.277+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-7] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2025-08-01T15:07:16Z
+2025-09-07T20:48:57.278+07:00  WARN 364 --- [backend] [http-nio-8080-exec-7] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /auth/ from IP: 0:0:0:0:0:0:0:1
+2025-09-07T20:50:22.730+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:50:22.732+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-10] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2025-08-01T15:07:16Z
+2025-09-07T20:50:22.732+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-10] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2025-09-07T20:50:22.733+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-10] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2025-08-01T15:07:16Z
+2025-09-07T20:50:22.733+07:00  WARN 364 --- [backend] [http-nio-8080-exec-10] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /auth/register from IP: 0:0:0:0:0:0:0:1
+2025-09-07T20:50:40.978+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:50:40.979+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-3] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2025-08-01T15:07:16Z
+2025-09-07T20:50:40.980+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-3] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2025-09-07T20:50:40.980+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-3] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2025-08-01T15:07:16Z
+2025-09-07T20:50:40.980+07:00  WARN 364 --- [backend] [http-nio-8080-exec-3] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /auth/register from IP: 0:0:0:0:0:0:0:1
+2025-09-07T20:51:03.759+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /a
+2025-09-07T20:51:03.759+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:51:03.832+07:00  WARN 364 --- [backend] [http-nio-8080-exec-1] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /a from IP: 0:0:0:0:0:0:0:1
+2025-09-07T20:51:24.088+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T20:51:24.088+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:51:24.088+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T20:51:24.251+07:00  INFO 364 --- [backend] [http-nio-8080-exec-2] s.controller.AuthenticationController    : Authentication request for username: sonlee1
+2025-09-07T20:52:55.290+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:52:55.348+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T20:52:55.354+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@b77bc8bd, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[]]
+2025-09-07T20:52:55.356+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T20:53:36.401+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:53:36.402+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:53:36.402+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T20:53:42.264+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:53:42.264+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:53:42.264+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T20:53:50.032+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:53:50.032+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:53:50.033+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T20:56:40.697+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:56:40.698+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:56:40.699+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T20:56:41.276+07:00  INFO 364 --- [backend] [http-nio-8080-exec-4] s.controller.AuthenticationController    : Registration request for username: sonle10
+2025-09-07T20:56:47.457+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:56:47.457+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:56:47.457+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T20:56:47.459+07:00  INFO 364 --- [backend] [http-nio-8080-exec-6] s.controller.AuthenticationController    : Registration request for username: sonle01
+2025-09-07T20:56:55.013+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T20:56:55.014+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T20:56:55.014+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T20:56:55.018+07:00  INFO 364 --- [backend] [http-nio-8080-exec-8] s.controller.AuthenticationController    : Registration request for username: sonle01
+2025-09-07T21:03:26.613+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T21:03:26.614+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:03:26.614+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T21:03:26.617+07:00  INFO 364 --- [backend] [http-nio-8080-exec-3] s.controller.AuthenticationController    : Registration request for username: sonle02
+2025-09-07T21:03:56.152+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T21:03:56.153+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:03:56.153+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T21:03:56.154+07:00  INFO 364 --- [backend] [http-nio-8080-exec-1] s.controller.AuthenticationController    : Authentication request for username: sonle01
+2025-09-07T21:04:05.536+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T21:04:05.537+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:04:05.630+07:00 DEBUG 364 --- [backend] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T21:04:05.631+07:00  INFO 364 --- [backend] [http-nio-8080-exec-2] s.controller.AuthenticationController    : Authentication request for username: sonle02
+2025-09-07T21:17:35.097+07:00  INFO 14120 --- [backend] [main] simpleSecurity.Main                      : Starting Main using Java 21.0.7 with PID 14120 (C:\Users\ADMIN\Desktop\backend-main\security\build\classes\java\main started by ADMIN in C:\Users\ADMIN\Desktop\backend-main\security)
+2025-09-07T21:17:35.105+07:00  INFO 14120 --- [backend] [main] simpleSecurity.Main                      : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T21:17:36.855+07:00  INFO 14120 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T21:17:36.858+07:00  INFO 14120 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2025-09-07T21:17:36.910+07:00  INFO 14120 --- [backend] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface simpleSecurity.repository.PermissionRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-09-07T21:17:36.912+07:00  INFO 14120 --- [backend] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface simpleSecurity.repository.RefreshTokenRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-09-07T21:17:36.913+07:00  INFO 14120 --- [backend] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface simpleSecurity.repository.RoleRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-09-07T21:17:36.915+07:00  INFO 14120 --- [backend] [main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface simpleSecurity.repository.UserRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2025-09-07T21:17:36.916+07:00  INFO 14120 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 0 JDBC repository interfaces.
+2025-09-07T21:17:36.933+07:00  INFO 14120 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T21:17:36.935+07:00  INFO 14120 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-07T21:17:37.034+07:00  INFO 14120 --- [backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 88 ms. Found 4 JPA repository interfaces.
+2025-09-07T21:17:38.290+07:00  INFO 14120 --- [backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-07T21:17:38.314+07:00  INFO 14120 --- [backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T21:17:38.314+07:00  INFO 14120 --- [backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-09-07T21:17:38.400+07:00  INFO 14120 --- [backend] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T21:17:38.401+07:00  INFO 14120 --- [backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3195 ms
+2025-09-07T21:17:38.683+07:00  INFO 14120 --- [backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-07T21:17:38.835+07:00  INFO 14120 --- [backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-07T21:17:38.892+07:00  INFO 14120 --- [backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-07T21:17:39.444+07:00  INFO 14120 --- [backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-07T21:17:39.490+07:00  INFO 14120 --- [backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-07T21:17:40.200+07:00  INFO 14120 --- [backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7962a746
+2025-09-07T21:17:40.207+07:00  INFO 14120 --- [backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-07T21:17:40.718+07:00  WARN 14120 --- [backend] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-07T21:17:40.764+07:00  INFO 14120 --- [backend] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.41
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-07T21:17:42.199+07:00  INFO 14120 --- [backend] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-07T21:17:42.992+07:00  INFO 14120 --- [backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-07T21:17:43.626+07:00  INFO 14120 --- [backend] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-07T21:17:44.592+07:00  INFO 14120 --- [backend] [main] s.configuration.ScheduleConfiguration    : Task scheduler initialized with pool size: 0
+2025-09-07T21:17:44.683+07:00  WARN 14120 --- [backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-07T21:17:45.117+07:00 DEBUG 14120 --- [backend] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2025-09-07T21:17:45.691+07:00 DEBUG 14120 --- [backend] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-09-07T21:17:46.333+07:00  INFO 14120 --- [backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-07T21:17:46.352+07:00  INFO 14120 --- [backend] [main] simpleSecurity.Main                      : Started Main in 12.209 seconds (process running for 13.639)
+2025-09-07T21:18:29.903+07:00  INFO 14120 --- [backend] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T21:18:29.904+07:00  INFO 14120 --- [backend] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T21:18:29.907+07:00  INFO 14120 --- [backend] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-09-07T21:18:29.971+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T21:18:29.981+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:18:29.983+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T21:18:30.109+07:00  INFO 14120 --- [backend] [http-nio-8080-exec-1] s.controller.AuthenticationController    : Authentication request for username: sonle01
+2025-09-07T21:20:08.576+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /auth/logout
+2025-09-07T21:20:08.577+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:20:08.579+07:00  WARN 14120 --- [backend] [http-nio-8080-exec-5] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /auth/logout from IP: 0:0:0:0:0:0:0:1
+2025-09-07T21:20:44.636+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /auth/logout
+2025-09-07T21:20:44.652+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:20:44.653+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:20:44.654+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /auth/logout
+2025-09-07T21:20:44.703+07:00  INFO 14120 --- [backend] [http-nio-8080-exec-6] s.controller.AuthenticationController    : Logout request
+2025-09-07T21:21:45.108+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /p
+2025-09-07T21:21:45.109+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:21:45.110+07:00  WARN 14120 --- [backend] [http-nio-8080-exec-8] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /p from IP: 0:0:0:0:0:0:0:1
+2025-09-07T21:22:08.470+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:22:08.471+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:22:08.471+07:00  WARN 14120 --- [backend] [http-nio-8080-exec-10] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /permissions from IP: 0:0:0:0:0:0:0:1
+2025-09-07T21:22:54.401+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:22:54.402+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-2] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:22:54.403+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-2] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:22:54.403+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:23:17.987+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:23:17.989+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-1] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:23:17.989+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-1] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:23:17.990+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:23:31.560+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:23:31.563+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:23:31.563+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:23:31.564+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:23:40.969+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:23:40.970+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-4] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:23:40.971+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-4] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:23:40.971+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:24:09.714+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:24:09.716+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:24:09.716+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:24:09.717+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:24:17.242+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:24:17.243+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:24:17.244+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:24:17.245+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:24:25.463+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:24:25.464+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-7] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:24:25.464+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-7] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:24:25.465+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:24:33.529+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:24:33.530+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:24:33.530+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:24:33.531+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:24:40.793+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:24:40.794+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-9] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:24:40.794+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-9] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:24:40.795+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:24:49.762+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:24:49.764+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:24:49.764+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:24:49.764+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:26:09.091+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /users
+2025-09-07T21:26:09.092+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:26:09.092+07:00  WARN 14120 --- [backend] [http-nio-8080-exec-3] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /users from IP: 0:0:0:0:0:0:0:1
+2025-09-07T21:26:40.497+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /users
+2025-09-07T21:26:40.498+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-4] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:26:40.499+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-4] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:26:40.499+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /users
+2025-09-07T21:27:32.604+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /roles
+2025-09-07T21:27:32.605+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:27:32.605+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:27:32.606+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /roles
+2025-09-07T21:27:32.621+07:00  WARN 14120 --- [backend] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Failure in @ExceptionHandler simpleSecurity.exception.GlobalExceptionHandler#handlingRuntimeException(RuntimeException)
+
+java.lang.IllegalStateException: Could not resolve parameter [0] in org.springframework.http.ResponseEntity<simpleSecurity.dto.dto.ApiResponse> simpleSecurity.exception.GlobalExceptionHandler.handlingRuntimeException(java.lang.RuntimeException): No suitable resolver
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1360) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.43.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.43.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.authentication.AuthenticationFilter.doFilterInternal(AuthenticationFilter.java:177) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:158) ~[spring-security-oauth2-resource-server-6.5.2.jar:6.5.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.5.2.jar:6.5.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319) ~[spring-security-config-6.5.2.jar:6.5.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$4(HandlerMappingIntrospector.java:267) ~[spring-webmvc-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240) ~[spring-security-config-6.5.2.jar:6.5.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.9.jar:6.2.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.43.jar:10.1.43]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-09-07T21:27:32.637+07:00  WARN 14120 --- [backend] [http-nio-8080-exec-5] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotSupportedException: Content-Type 'text/plain;charset=UTF-8' is not supported]
+2025-09-07T21:27:32.652+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /error
+2025-09-07T21:27:32.652+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /error
+2025-09-07T21:27:38.121+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /roles
+2025-09-07T21:27:38.122+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:27:38.122+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:27:38.123+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /roles
+2025-09-07T21:32:15.480+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing PUT /roles/ADMIN
+2025-09-07T21:32:15.481+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:32:15.481+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured PUT /roles/ADMIN
+2025-09-07T21:32:48.371+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:32:48.418+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2025-09-03T15:24:25Z
+2025-09-07T21:32:48.430+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2025-09-07T21:32:48.441+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-10] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2025-09-03T15:24:25Z
+2025-09-07T21:32:48.451+07:00  WARN 14120 --- [backend] [http-nio-8080-exec-10] s.c.CustomAuthenticationEntryPoint       : Unauthorized access attempt to: /permissions from IP: 0:0:0:0:0:0:0:1
+2025-09-07T21:33:19.368+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /permissions
+2025-09-07T21:33:19.370+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-2] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:33:19.370+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-2] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:33:19.371+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /permissions
+2025-09-07T21:33:25.890+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /permissions
+2025-09-07T21:33:25.892+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:33:25.893+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:33:25.893+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /permissions
+2025-09-07T21:35:42.955+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing PUT /roles/ADMIN
+2025-09-07T21:35:42.956+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T21:35:42.957+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured PUT /roles/ADMIN
+2025-09-07T21:36:10.127+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /users
+2025-09-07T21:36:10.128+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-7] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2025-09-07T21:36:10.129+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-7] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@e904f93c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2025-09-07T21:36:10.129+07:00 DEBUG 14120 --- [backend] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /users
